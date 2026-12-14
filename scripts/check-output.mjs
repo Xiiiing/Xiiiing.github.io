@@ -4,7 +4,7 @@ import { resolve } from 'node:path'
 import vm from 'node:vm'
 
 const dist = resolve('dist')
-const origin = 'https://xiiiing.github.io'
+const origin = 'https://www.royee.xyz'
 const independentSites = ['/wiki/', '/ui-design-atlas/']
 const routes = JSON.parse(await readFile('migration/legacy-routes.json', 'utf8'))
 const assets = JSON.parse(await readFile('migration/legacy-assets.json', 'utf8'))

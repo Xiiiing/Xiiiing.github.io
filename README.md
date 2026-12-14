@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://xiiiing.github.io/">
+  <a href="https://www.royee.xyz/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="public/_img/logo-reverse.svg">
       <img src="public/_img/logo.svg" alt="Xiiiing 折角标识" width="176" height="176">
@@ -12,11 +12,11 @@
 <p align="center">学习、记录与实践。把感兴趣的事，慢慢做成自己的作品。</p>
 
 <p align="center">
-  <strong>个人主页：</strong><a href="https://xiiiing.github.io/">xiiiing.github.io</a>
+  <strong>个人主页：</strong><a href="https://www.royee.xyz/">www.royee.xyz</a>
 </p>
 
 <p align="center">
-  <a href="https://xiiiing.github.io/">访问主页</a> · <a href="https://xiiiing.github.io/me/">关于我</a> · <a href="https://xiiiing.github.io/projects/">项目与作品</a>
+  <a href="https://www.royee.xyz/">访问主页</a> · <a href="https://www.royee.xyz/me/">关于我</a> · <a href="https://www.royee.xyz/projects/">项目与作品</a>
 </p>
 
 ---
@@ -29,16 +29,16 @@
 
 ## 在这里看看
 
-**[关于我](https://xiiiing.github.io/me/)** — 目前关注的问题、常用的技术与工具，以及求学经历和研究之外的兴趣。
+**[关于我](https://www.royee.xyz/me/)** — 目前关注的问题、常用的技术与工具，以及求学经历和研究之外的兴趣。
 
-**[项目与作品](https://xiiiing.github.io/projects/)** — 浏览正在维护的个人项目，从这里进入各自独立的空间。
+**[项目与作品](https://www.royee.xyz/projects/)** — 浏览正在维护的个人项目，从这里进入各自独立的空间。
 
 ## 我的另外两个空间
 
 | 空间 | 里面有什么 |
 | --- | --- |
-| [Xiiiing's Wiki](https://xiiiing.github.io/wiki/) | 研究、工程与算法的学习记录，论文阅读和实践笔记。 |
-| [UI Design Atlas](https://xiiiing.github.io/ui-design-atlas/) | 可以直接体验的界面图鉴，整理动效、组件、页面和完整案例。 |
+| [Xiiiing's Wiki](https://www.royee.xyz/wiki/) | 研究、工程与算法的学习记录，论文阅读和实践笔记。 |
+| [UI Design Atlas](https://www.royee.xyz/ui-design-atlas/) | 可以直接体验的界面图鉴，整理动效、组件、页面和完整案例。 |
 
 主页负责介绍我和这些项目；完整的文章、阅读笔记和知识分类留在 Wiki，界面体验与设计资料留在 UI 图鉴。
 

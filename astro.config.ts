@@ -3,7 +3,7 @@ import AstroPureIntegration from 'astro-pure'
 import config from './src/site.config'
 
 export default defineConfig({
-  site: 'https://xiiiing.github.io',
+  site: 'https://www.royee.xyz',
   output: 'static',
   trailingSlash: 'always',
   fonts: [{
